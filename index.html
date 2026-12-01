@@ -1,38 +1,28 @@
 <!DOCTYPE html>
-<!-- lang="en" tells browsers and screen readers the page is in English -->
 <html lang="en">
 <head>
-    <!-- charset makes sure letters and symbols display correctly -->
     <meta charset="UTF-8">
-    <!-- viewport makes the page scale correctly on phones (needed for responsiveness) -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lions Hub</title>
-    <!-- Links this HTML file to the external CSS file for all styling -->
     <link rel="stylesheet" href="styles.css">
 </head>
 
-<!-- FIX: everything visible now lives inside ONE <body>.
-     Before, there was a stray </nav>, <script>, </body>, and </html> up here. -->
+<
 <body>
 
     <h1>Lincoln University</h1>
 
     <p>This website is trying to bring all Lincoln University information into one place.</p>
 
-    <!-- label "for" matches the input's id, so clicking the label focuses the box -->
     <label for="site-search">Search resources:</label>
-    <!-- JavaScript finds this box using its id "site-search" -->
     <input type="text" id="site-search" placeholder="Try sports, dining, classes...">
-    <!-- JavaScript changes this text to give feedback.
-         aria-live="polite" makes screen readers announce the change -->
+   
     <p id="search-feedback" aria-live="polite">Type to filter the resources below.</p>
 
-    <!-- .card-container uses CSS Grid to place the cards in 3 columns -->
     <div class="card-container">
 
         <div class="card">
             <h2>Events</h2>
-            <!-- target="_blank" opens a new tab; rel="noopener" is a security setting for new tabs -->
             <a href="https://lionsconnect.lincoln.edu/events" target="_blank" rel="noopener">Click here to view campus events</a>
         </div>
 
@@ -60,10 +50,12 @@
             <h2>Academic Calendar</h2>
             <a href="https://www.lincoln.edu/academics/academic-affairs/registrar/academic-calendar.html" target="_blank" rel="noopener">Click here to view the academic calendar</a>
         </div>
-
+         <div class="card">
+            <h2>Campus Weather</h2>
+            <p id="weather-info">Loading current weather...</p>
+        </div>
     </div>
 
-    <!-- Navigation links to the other pages. CSS uses Flexbox to line them up in a row -->
     <nav>
         <ul>
             <li><a href="index.html">Back to Home</a></li>
@@ -72,9 +64,9 @@
         </ul>
     </nav>
 
-    <!-- FIX: the script now loads at the END of <body>, after the HTML exists,
-         so JavaScript can find the search box and cards -->
+   
     <script src="script.js"></script>
-
+  
+    <script src="weather.js"></script>
 </body>
 </html>
