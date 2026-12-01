@@ -1,36 +1,58 @@
 <!DOCTYPE html>
-
-<html>
+<html lang="en">
 <head>
-    <title>Contact Us</title>   
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
     <link rel="stylesheet" href="styles.css">
 </head>
+
+
 <body>
+
     <h1>Contact Us</h1>
     <p>Feel free to reach out to us with any questions or feedback!</p>
-</body>
-<nav>
+
+    
+    <main>
+        <h2>Contact Form</h2>
+
+        
+        <form id="contact-form">
+
+            <label for="name">Name:</label><br>
+            <!-- required = the browser won't submit until this is filled in -->
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <!-- type="email" makes the browser check for an @ and a valid format -->
+            <input type="email" id="email" name="email" required><br><br>
+
+            
+            <p>Reason for contacting:</p>
+            <input type="radio" id="reason-question" name="reason" value="question" checked>
+            <label for="reason-question">Question</label><br>
+            <input type="radio" id="reason-feedback" name="reason" value="feedback">
+            <label for="reason-feedback">Feedback</label><br><br>
+
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="4" required></textarea><br><br>
+
+            <button type="submit">Send Message</button>
+        </form>
+
+        <p id="form-feedback" aria-live="polite"></p>
+    </main>
+
+    <nav>
         <ul>
             <li><a href="index.html">Back to Home</a></li>
-        <li><a href="page2.html">Things You Should Know</a></li>
+            <li><a href="page2.html">Things You Should Know</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
         </ul>
     </nav>
-    <body>
-        <main>
-            <h2>Contact Form</h2>
-            <form action="submit_form.php" method="post">
-                <label for="name">Name:</label><br>
-                <input type="text" id="name" name="name" required><br><br>
 
-                <label for="email">Email:</label><br>
-                <input type="email" id="email" name="email" required><br><br>
+    <script src="contact.js"></script>
 
-                <label for="message">Message:</label><br>
-                <textarea id="message" name="message" rows="4" required></textarea><br><br>
-
-                
-                <input type="radio" id="radio1" name="item 1" value="item 1">
-                <label for="radio1">Option 1</label><br>
-            </form>
-    </body> 
+</body>
 </html>
