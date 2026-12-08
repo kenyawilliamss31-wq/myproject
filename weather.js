@@ -1,6 +1,6 @@
 const weatherInfo = document.getElementById("weather-info");
 
-
+//
 const weatherURL = "https://api.open-meteo.com/v1/forecast?latitude=39.81&longitude=-75.93" +
     "&current=temperature_2m,weather_code,wind_speed_10m" +
     "&temperature_unit=fahrenheit&wind_speed_unit=mph&timezone=America/New_York";

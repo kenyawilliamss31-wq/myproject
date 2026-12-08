@@ -2,7 +2,7 @@
 const searchBox = document.getElementById("site-search");
 const feedback = document.getElementById("search-feedback");
 const cards = document.querySelectorAll(".card-container > div");
-
+//
 searchBox.addEventListener("input", function () {
 
 

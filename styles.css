@@ -178,3 +178,54 @@ img {
         font-size: 1.6em;
     }
 }
+
+
+/* ---------- Page 2 video background ---------- */
+
+/* The video covers the whole screen and stays in place when you scroll */
+.bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;   /* fills the screen without stretching */
+    z-index: -2;         /* sits behind everything */
+}
+
+/* White see-through layer between the video and the content */
+.video-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.55);
+    z-index: -1;
+}
+
+/* Remove the gradient on page 2 so the video can show through */
+body.video-page {
+    background: none;
+}
+
+/* Give the plain text on page 2 a light box so it is readable over the video */
+.video-page > p,
+.video-page > h2,
+.video-page > ul {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 10px 16px;
+    border-radius: 12px;
+}
+
+/* Extra space on the left so the list bullets stay inside the box */
+.video-page > ul {
+    padding-left: 36px;
+}
+
+/* Accessibility: if a user turns on "reduce motion" on their device, hide the video */
+@media (prefers-reduced-motion: reduce) {
+    .bg-video {
+        display: none;
+    }
+}

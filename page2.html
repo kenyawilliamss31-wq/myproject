@@ -10,7 +10,17 @@
 </head>
 
 
-<body>
+<body class="video-page">
+
+    <!-- Background video: autoplay + muted + loop so it plays quietly on repeat.
+         playsinline stops phones from opening it full screen.
+         aria-hidden hides it from screen readers because it is only decoration. -->
+    <video class="bg-video" autoplay muted loop playsinline poster="videos/campus-poster.jpg" aria-hidden="true">
+        <source src="videos/campus.mp4" type="video/mp4">
+    </video>
+
+    <!-- See-through white layer on top of the video so the text stays easy to read -->
+    <div class="video-overlay"></div>
 
     <h1>Lincoln University is a Great Place to Learn</h1>
 
