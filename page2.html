@@ -12,9 +12,13 @@
 
 <body class="video-page">
 
-    `
-<video class="bg-video" autoplay muted loop playsinline poster="campus-poster.jpg" aria-hidden="true">       <source src="campus.mp4" type="video/mp4">
-
+    <!-- Background video: autoplay + muted + loop so it plays quietly on repeat.
+         playsinline stops phones from opening it full screen.
+         aria-hidden hides it from screen readers because it is only decoration. -->
+    <video class="bg-video" autoplay muted loop playsinline poster="campus-poster.jpg" aria-hidden="true">
+        <source src="campus.mp4" type="video/mp4">
+    </video>
+    
     <!-- See-through white layer on top of the video so the text stays easy to read -->
     <div class="video-overlay"></div>
 
